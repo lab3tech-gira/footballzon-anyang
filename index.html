@@ -128,6 +128,14 @@
       <span class="arrow">→</span>
     </a>
 
+    <button type="button" class="btn primary" style="width:100%;text-align:left;cursor:pointer;font-family:inherit;" onclick="if(window.ChannelIO){window.ChannelIO('showMessenger');}">
+      <div class="left">
+        <span class="title">웹에서 바로 채팅 상담 (채널톡)</span>
+        <span class="sub">앱 이동 없이 이 화면에서 바로 문의</span>
+      </div>
+      <span class="arrow">→</span>
+    </button>
+
     <div class="section-label">반별 상세 안내</div>
 
     <a class="btn" href="https://footballzon.com/academy/hobby?utm_source=instagram&utm_medium=bio&utm_campaign=links">
@@ -177,5 +185,9 @@
       footballzon.com/academy
     </footer>
   </main>
+  <script>
+    (function(){var w=window;if(w.ChannelIO){return;}var ch=function(){ch.c(arguments);};ch.q=[];ch.c=function(args){ch.q.push(args);};w.ChannelIO=ch;function l(){if(w.ChannelIOInitialized){return;}w.ChannelIOInitialized=true;var s=document.createElement("script");s.type="text/javascript";s.async=true;s.src="https://cdn.channel.io/plugin/ch-plugin-web.js";var x=document.getElementsByTagName("script")[0];if(x.parentNode){x.parentNode.insertBefore(s,x);}}if(document.readyState==="complete"){l();}else{w.addEventListener("DOMContentLoaded",l);w.addEventListener("load",l);}})();
+    ChannelIO('boot', { pluginKey: '22306611-98d3-46f4-90fd-b810563fe7f9' });
+  </script>
 </body>
 </html>
